@@ -1,7 +1,7 @@
 /* Spanish for Dentists: medidor de tests por bloques */
 (function () {
   'use strict';
-  var BLOQUES = ["01-05", "06-10", "11-15", "16-20"];
+  var BLOQUES = ["01-05", "06-10", "11-15", "16-20", "21-25", "26-30"];
   var CLAVE = 'dental-bloques-mejor-v1', APROB = 90;
   function leer() { try { return JSON.parse(localStorage.getItem(CLAVE) || '{}') || {}; } catch (e) { return {}; } }
   function anotar(b, pct) {
